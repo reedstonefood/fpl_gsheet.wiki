@@ -1,0 +1,1 @@
+Methods as per the fixtures object (see API https://fantasy.premierleague.com/drf/fixtures)

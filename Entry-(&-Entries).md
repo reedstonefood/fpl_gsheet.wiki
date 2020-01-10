@@ -1,8 +1,8 @@
 # Entry
 
-transfers = an array based on the "history" object of https://fantasy.premierleague.com/drf/entry/#{id}/transfers
+transfers = an array based on the "history" object of https://fantasy.premierleague.com/api/entry/#{id}/transfers/
 
-history = A history of the performance of the team, using the API https://fantasy.premierleague.com/drf/entry/#{id}/history
+history = A history of the performance of the team, using the API https://fantasy.premierleague.com/api/entry/#{id}/history/
 
 chips
 

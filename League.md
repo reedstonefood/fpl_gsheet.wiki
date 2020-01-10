@@ -2,4 +2,4 @@
 
 *id* - the id of the league.
 
-*standings* - an array of the current standings. See standings -> results on https://fantasy.premierleague.com/drf/leagues-classic-standings/781879
+*standings* - an array of the current standings. See standings -> results on https://fantasy.premierleague.com/api/leagues-classic/#{league_id}/standings/
